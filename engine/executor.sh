@@ -7,8 +7,8 @@ local_check() {
     write_log $(echo "Agent Manager: ";eval $CHK_Agent_Manager)
     write_log $(echo "System SELinux Status: ";eval $CHK_SE_Status)
     write_log $(echo "System Firewalld Status: ";eval $CHK_FW_Status)
-    write_log $(echo "Connection to Manager: ";eval $CHK_Agent_Net_To_Manager)
-    write_log $(echo "Connection to Child: ";eval $CHK_Agent_Net_To_Child)
+    write_log $(echo "Connection to Manager($CHK_Agent_Manager): ";eval $CHK_Agent_Net_To_Manager)
+    write_log $(echo "Connection to Child($CHK_Agent_Manager): ";eval $CHK_Agent_Net_To_Child)
 
 
 
