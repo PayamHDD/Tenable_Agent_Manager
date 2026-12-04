@@ -90,21 +90,6 @@ parse_arguments() {
     while [[ $# -gt 0 ]]; do
 
         case "$1" in
-            --remote)
-                REMOTE=true
-                shift 2
-                ;;
-
-            --install)
-                INSTALL=true
-                shift
-                ;;
-
-            --addr)
-                # Check if argument is a file or an IP address
-                shift
-                ;;
-
             --help)
                 goHelp
                 exit 0
@@ -127,17 +112,7 @@ parse_arguments() {
 # ==========================================
 
 validate_arguments() {
-
-    # Benchmark validation
-    if [[ "$LOCAL" == true && "$REMOTE" == true ]]; then
-        echo "ERROR: '--local' can not be used with '--remote'." >&2
-        exit 1
-    fi
-
-    if [[ "$CHECK" == true && "$INSTALL" == true ]]; then
-        echo "ERROR: '--check' can not be used with '--install'." >&2
-        exit 1
-    fi
+    echo "Everything OK for now!"
 }
 
 # ==========================================
