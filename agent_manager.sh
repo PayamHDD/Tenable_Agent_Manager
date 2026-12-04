@@ -24,6 +24,11 @@ source "$SCRIPT_DIR/TenableAgentMGR.conf"
 ENGINE_DIR="$SCRIPT_DIR/$ENGINE_DIR"
 LOG_DIR="$SCRIPT_DIR/$LOG_DIR"
 
+source "$ENGINE_DIR"/check_os.sh
+source "$ENGINE_DIR"/executor.sh
+source "$ENGINE_DIR"/logging.sh
+
+
 # ==========================================
 # Check Permissions
 # ==========================================

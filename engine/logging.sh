@@ -17,6 +17,6 @@ touch "$LOG_FILE" || {
 }
 
 write_log() {
-    local MSG="$1"
+    local MSG="$@"
     printf '[%s] %s\n' "$(date +'%Y-%m-%d %H:%M:%S')" "$MSG" >> "$LOG_FILE"
 }
