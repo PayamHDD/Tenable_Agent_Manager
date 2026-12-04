@@ -120,23 +120,9 @@ validate_arguments() {
 # ==========================================
 main() {
   goBanner
-  if [[ "$REMOTE"==true ]]; then
-      if [[ "$INSTALL"==true ]]; then
-          logger "Remote Installation Service Started"
-      else
-          logger "Remote Check Service Started"
-      fi
-  else
-      check_permissions
-      check_os
-      if [[ "$INSTALL"==true ]]; then
-          logger "Local Installer Service Started"
-          local_install
-      else
-          logger "Local Check Service Started"
-          local_check
-      fi
-  fi
+  logger "Local Check Service Started"
+  local_check
+
 }
 
 # ==========================================
